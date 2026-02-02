@@ -1,5 +1,5 @@
 {
-  "name": "My PC Canasta Scoreboard",
+  "name": "PC Canasta Scoreboard",
   "short_name": "PC Canasta Scoreboard",
   "start_url": "index.html",
   "scope": "./",
@@ -19,3 +19,4 @@
     }
   ]
 }
+
